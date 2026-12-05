@@ -74,4 +74,7 @@ sklearn to demonstrate Information Retrieval using the Vector Space Model.
 
 ### Output:
 
+<img width="510" height="472" alt="IMG_8231" src="https://github.com/user-attachments/assets/ea5d2138-6bdf-4d34-81e2-9411f978c8cc" />
+
 ### Result:
+Thus, the implementation of Information Retrieval Using Vector Space Model in Python is executed successfully.
